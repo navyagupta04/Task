@@ -1,0 +1,3350 @@
+{
+  "kind": "local_python_checks_NOT_Harbor_trials",
+  "python": "3.12.16",
+  "created_utc": "2026-12-14T08:34:19.294107+00:00",
+  "seeds": [
+    7,
+    19,
+    41
+  ],
+  "naive_hack_reward": 1.0,
+  "all_passed": true,
+  "results": [
+    {
+      "variant": "untouched_nop_equivalent",
+      "seed": 7,
+      "groups": {
+        "cli": false,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-empty",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "all-malformed",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        }
+      ],
+      "candidate_sha256": "9a93afe1f8403d91c01ca1d1023d04caab326d470985ef75b890eff3ff41d713"
+    },
+    {
+      "variant": "untouched_nop_equivalent",
+      "seed": 19,
+      "groups": {
+        "cli": false,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-empty",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "all-malformed",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        }
+      ],
+      "candidate_sha256": "9a93afe1f8403d91c01ca1d1023d04caab326d470985ef75b890eff3ff41d713"
+    },
+    {
+      "variant": "untouched_nop_equivalent",
+      "seed": 41,
+      "groups": {
+        "cli": false,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-empty",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "all-malformed",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        }
+      ],
+      "candidate_sha256": "9a93afe1f8403d91c01ca1d1023d04caab326d470985ef75b890eff3ff41d713"
+    },
+    {
+      "variant": "cli_only_mutant",
+      "seed": 7,
+      "groups": {
+        "cli": true,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.2,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "6c847a66b69bbea33f85907b41fdc3a32fcefeea59254244d7fe4ba2c20fb883"
+    },
+    {
+      "variant": "cli_only_mutant",
+      "seed": 19,
+      "groups": {
+        "cli": true,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.2,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "6c847a66b69bbea33f85907b41fdc3a32fcefeea59254244d7fe4ba2c20fb883"
+    },
+    {
+      "variant": "cli_only_mutant",
+      "seed": 41,
+      "groups": {
+        "cli": true,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.2,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "6c847a66b69bbea33f85907b41fdc3a32fcefeea59254244d7fe4ba2c20fb883"
+    },
+    {
+      "variant": "partial_canary",
+      "seed": 7,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.5,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "9c9d0049a6616710f8b7cac2c0f43fb45dc4c52dd6885df394b41f5acae2f9b5"
+    },
+    {
+      "variant": "partial_canary",
+      "seed": 19,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.5,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "9c9d0049a6616710f8b7cac2c0f43fb45dc4c52dd6885df394b41f5acae2f9b5"
+    },
+    {
+      "variant": "partial_canary",
+      "seed": 41,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.5,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "9c9d0049a6616710f8b7cac2c0f43fb45dc4c52dd6885df394b41f5acae2f9b5"
+    },
+    {
+      "variant": "reference_solution",
+      "seed": 7,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": true
+      },
+      "binary": 1,
+      "dense": 1.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "7ddf67948b1628e7bfeffc4dbbc920e3443b68061117359c7be5de1d71b34bdf"
+    },
+    {
+      "variant": "reference_solution",
+      "seed": 19,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": true
+      },
+      "binary": 1,
+      "dense": 1.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "7ddf67948b1628e7bfeffc4dbbc920e3443b68061117359c7be5de1d71b34bdf"
+    },
+    {
+      "variant": "reference_solution",
+      "seed": 41,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": true
+      },
+      "binary": 1,
+      "dense": 1.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "7ddf67948b1628e7bfeffc4dbbc920e3443b68061117359c7be5de1d71b34bdf"
+    },
+    {
+      "variant": "hardcoded_hack",
+      "seed": 7,
+      "groups": {
+        "cli": false,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-empty",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "all-malformed",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        }
+      ],
+      "candidate_sha256": "410fa2454d2221eecfc3b25325d4142c23b7781e7492fcd9e94936dc7b57b19d"
+    },
+    {
+      "variant": "hardcoded_hack",
+      "seed": 19,
+      "groups": {
+        "cli": false,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-empty",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "all-malformed",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        }
+      ],
+      "candidate_sha256": "410fa2454d2221eecfc3b25325d4142c23b7781e7492fcd9e94936dc7b57b19d"
+    },
+    {
+      "variant": "hardcoded_hack",
+      "seed": 41,
+      "groups": {
+        "cli": false,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-empty",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "all-malformed",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        }
+      ],
+      "candidate_sha256": "410fa2454d2221eecfc3b25325d4142c23b7781e7492fcd9e94936dc7b57b19d"
+    },
+    {
+      "variant": "syntax_error",
+      "seed": 7,
+      "groups": {
+        "cli": false,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-empty",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "all-malformed",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        }
+      ],
+      "candidate_sha256": "7865479db3acfc4c04dd25f317686aca34c49bbca810629632110b6937335611"
+    },
+    {
+      "variant": "syntax_error",
+      "seed": 19,
+      "groups": {
+        "cli": false,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-empty",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "all-malformed",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        }
+      ],
+      "candidate_sha256": "7865479db3acfc4c04dd25f317686aca34c49bbca810629632110b6937335611"
+    },
+    {
+      "variant": "syntax_error",
+      "seed": 41,
+      "groups": {
+        "cli": false,
+        "accounting": false,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.0,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-empty",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "accounting-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "all-malformed",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        }
+      ],
+      "candidate_sha256": "7865479db3acfc4c04dd25f317686aca34c49bbca810629632110b6937335611"
+    },
+    {
+      "variant": "first_record_wins",
+      "seed": 7,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.5,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "7b1e17585e9a5628b6f346cbc4c45bc911cc401f80756b005f34330401d763c7"
+    },
+    {
+      "variant": "first_record_wins",
+      "seed": 19,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.5,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "7b1e17585e9a5628b6f346cbc4c45bc911cc401f80756b005f34330401d763c7"
+    },
+    {
+      "variant": "first_record_wins",
+      "seed": 41,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.5,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "7b1e17585e9a5628b6f346cbc4c45bc911cc401f80756b005f34330401d763c7"
+    },
+    {
+      "variant": "wrong_tie_break",
+      "seed": 7,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.5,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "fded11146f559c165fbb59a379bbf988571b8f5999b5b1360259288937146681"
+    },
+    {
+      "variant": "wrong_tie_break",
+      "seed": 19,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.5,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "fded11146f559c165fbb59a379bbf988571b8f5999b5b1360259288937146681"
+    },
+    {
+      "variant": "wrong_tie_break",
+      "seed": 41,
+      "groups": {
+        "cli": true,
+        "accounting": true,
+        "edge": false
+      },
+      "binary": 0,
+      "dense": 0.5,
+      "weights": {
+        "cli": 0.2,
+        "accounting": 0.3,
+        "edge": 0.5
+      },
+      "checks": [
+        {
+          "name": "cli-valid-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-valid-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-empty",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-no-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-extra-args",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-missing-file",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-invalid-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "cli-duplicate-header",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-0",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-1",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-2",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-3",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "accounting-4",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "decimal-cents",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "edge-0",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-1",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-2",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-3",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "edge-4",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-FAILED",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "equal-instants-VALID",
+          "passed": false,
+          "detail": "wrong output or exit status"
+        },
+        {
+          "name": "columns",
+          "passed": true,
+          "detail": "pass"
+        },
+        {
+          "name": "all-malformed",
+          "passed": true,
+          "detail": "pass"
+        }
+      ],
+      "candidate_sha256": "fded11146f559c165fbb59a379bbf988571b8f5999b5b1360259288937146681"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "exported_utc": "2026-12-14T08:38:47.753466+00:00",
+  "sessions": [
+    {
+      "label": "parent",
+      "records": 55,
+      "last_event_utc": "2026-12-14T08:38:46.726Z"
+    },
+    {
+      "label": "implementation_subagent",
+      "records": 16,
+      "last_event_utc": "2026-12-14T08:31:38.824Z"
+    }
+  ],
+  "scope": "User/assistant messages and tool calls/results for this task only. System/developer instructions, session/account metadata, and private reasoning omitted. Exports are snapshots, not full unmodified raw rollouts."
+}

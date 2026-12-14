@@ -1,0 +1,26 @@
+schema_version = "1.4"
+artifacts = ["/app/reconcile.py"]
+
+[task]
+name = "navyagupta04/reconcile-bug"
+version = "1.0.0"
+authors = [{name = "Navya Gupta"}]
+keywords = ["python", "csv", "reconciliation", "reward-design"]
+
+[metadata]
+author_name = "Navya Gupta"
+difficulty = "hard"
+category = "debugging"
+tags = ["python", "decimal", "timezones", "deduplication"]
+
+[agent]
+timeout_sec = 600.0
+
+[verifier]
+timeout_sec = 120.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
